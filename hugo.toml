@@ -17,7 +17,10 @@ style = "github-dark"
 
 [params]
   author = "Konlil"
-  info = "A passionate game developer who hopes for world peace."
+  info = [
+    "Making games. Hoping for world peace.",
+    "热爱游戏开发，愿世界和平。",
+  ]
   description = "Konlil's personal website"
   keywords = "blog,developer,personal"
   avatarurl = "images/avatar.png"
@@ -34,7 +37,7 @@ style = "github-dark"
   colorScheme = "auto"
   hidecolorschemetoggle = false
 
-  # customCSS = ["css/custom.css"]
+  customCSS = ["css/custom.css"]
   # customSCSS = ["scss/custom.scss"]
   # customJS = ["js/custom.js"]
 
