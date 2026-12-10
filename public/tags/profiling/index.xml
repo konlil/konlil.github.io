@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Profiling on Konlil</title>
+    <link>http://localhost:1313/tags/profiling/</link>
+    <description>Recent content in Profiling on Konlil</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 09 Dec 2026 18:08:43 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/profiling/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>手撸iOS调试工具</title>
+      <link>http://localhost:1313/posts/ios-profiling-tool/</link>
+      <pubDate>Wed, 09 Dec 2026 18:08:43 +0000</pubDate>
+      <guid>http://localhost:1313/posts/ios-profiling-tool/</guid>
+      <description>&lt;h3 id=&#34;开源社区资源&#34;&gt;&#xA;  开源社区资源&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#%e5%bc%80%e6%ba%90%e7%a4%be%e5%8c%ba%e8%b5%84%e6%ba%90&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;之前是阿里开源，现在不是了  &lt;a href=&#34;https://github.com/YueChen-C/py-ios-device&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/YueChen-C/py-ios-device&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;还有一个库是pymobiledevice3 &lt;a href=&#34;https://github.com/doronz88/pymobiledevice3&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;https://github.com/doronz88/pymobiledevice3&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+  </channel>
+</rss>

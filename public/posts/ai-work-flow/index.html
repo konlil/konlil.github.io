@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <title>
+  实际开发中的AI工作流综述 · Konlil
+</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Konlil">
+<meta name="description" content="汇总时下流行的AI编码工作流">
+<meta name="keywords" content="blog,developer,personal">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="实际开发中的AI工作流综述">
+  <meta name="twitter:description" content="汇总时下流行的AI编码工作流">
+
+<meta property="og:url" content="http://localhost:1313/posts/ai-work-flow/">
+  <meta property="og:site_name" content="Konlil">
+  <meta property="og:title" content="实际开发中的AI工作流综述">
+  <meta property="og:description" content="汇总时下流行的AI编码工作流">
+  <meta property="og:locale" content="en">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-01T22:08:43+00:00">
+    <meta property="article:modified_time" content="2026-12-01T22:08:43+00:00">
+    <meta property="article:tag" content="AI">
+    <meta property="article:tag" content="LLM">
+    <meta property="article:tag" content="Agent">
+
+
+
+
+<link rel="canonical" href="http://localhost:1313/posts/ai-work-flow/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.css" media="screen">
+
+
+
+
+
+
+  
+    
+    
+    <link rel="stylesheet" href="/css/coder-dark.css" media="screen">
+  
+
+
+
+ 
+  
+    
+    <link rel="stylesheet" href="/css/custom.css" media="screen">
+  
+
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/img/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/img/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+
+
+
+<body class="preload-transitions colorscheme-auto">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="http://localhost:1313/">
+      Konlil
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/posts/">Blog</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/projects/">Projects</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/about/">About</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+  <section class="container post">
+    <article>
+      <header>
+        <div class="post-title">
+          <h1 class="title">
+            <a class="title-link" href="http://localhost:1313/posts/ai-work-flow/">
+              实际开发中的AI工作流综述
+            </a>
+          </h1>
+        </div>
+        <div class="post-meta">
+          <div class="date">
+            <span class="posted-on">
+              <i class="fa-solid fa-calendar" aria-hidden="true"></i>
+              <time datetime="2026-12-01T22:08:43Z">
+                December 1, 2026
+              </time>
+            </span>
+            <span class="reading-time">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              One-minute read
+            </span>
+          </div>
+          
+          
+          <div class="tags">
+  <i class="fa-solid fa-tag" aria-hidden="true"></i>
+    <span class="tag">
+      <a href="/tags/ai/">AI</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/tags/llm/">LLM</a>
+    </span>
+      <span class="separator">•</span>
+    <span class="tag">
+      <a href="/tags/agent/">Agent</a>
+    </span></div>
+
+        </div>
+      </header>
+
+      <div class="post-content">
+        
+        <h3 id="目前流行的ai工作流">
+  目前流行的AI工作流
+  <a class="heading-link" href="#%e7%9b%ae%e5%89%8d%e6%b5%81%e8%a1%8c%e7%9a%84ai%e5%b7%a5%e4%bd%9c%e6%b5%81">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h3>
+<ul>
+<li>mattpocock/skills</li>
+<li>OpenSpec、SpecKit</li>
+<li>GStack</li>
+<li>Superpowers</li>
+<li>EGM: Elephant Goldfish Model</li>
+</ul>
+<h3 id="matt-pocock-skills">
+  Matt Pocock Skills
+  <a class="heading-link" href="#matt-pocock-skills">
+    <i class="fa-solid fa-link" aria-hidden="true" title="Link to heading"></i>
+    <span class="sr-only">Link to heading</span>
+  </a>
+</h3>
+<p><a href="https://images.openai.com/static-rsc-4/TgmgMoG7aj2LaW6x_w5blnQnJ7KyMxXi2L_0KkLyuccG-G6YOKSUGEjtzGe4rgGgfu32pLL2N9lxX4Zqu0q8Zmi3a7AQm6Y59X5VogMWmXIi-fwy6Ia2s6mhTrnNF6E_9Hy2Wzrt2pj1RfELdn7MOjL1hMz2KmWIEfs2Tf10oYA?purpose=inline"  class="external-link" target="_blank" rel="noopener">Matt Pocock Skills 完整指南 | 01MVP Docs | 01MVP</a></p>
+<p><a href="https://www.aihero.dev/watch-me-ship-a-21-000-line-feature-with-mattpocock-skills~ez95n?utm_source=chatgpt.com"  class="external-link" target="_blank" rel="noopener"><strong>Watch me ship a 21,000-line feature with mattpocock/skills</strong></a></p>
+<p>Matt 给出了非常明确的使用场景对应关系：</p>
+<table>
+  <thead>
+      <tr>
+          <th>当前任务状态</th>
+          <th>使用方式</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>已有 Tracker Ticket</td>
+          <td><code>/implement #42</code></td>
+      </tr>
+      <tr>
+          <td>有 Spec，但工作跨多个会话</td>
+          <td><code>/to-tickets</code> → <code>/implement</code></td>
+      </tr>
+      <tr>
+          <td>有 Spec，工作量很小</td>
+          <td>直接 <code>/implement</code></td>
+      </tr>
+      <tr>
+          <td>刚刚讨论清楚，且工作量很小</td>
+          <td>当前会话直接 <code>/implement</code></td>
+      </tr>
+      <tr>
+          <td>还没有形成明确方案</td>
+          <td><code>/grill-with-docs</code></td>
+      </tr>
+      <tr>
+          <td>一个具体行为，没有 Spec，希望测试驱动</td>
+          <td><code>/tdd</code></td>
+      </tr>
+      <tr>
+          <td>代码已经写好，只需要检查</td>
+          <td><code>/code-review</code></td>
+      </tr>
+  </tbody>
+</table>
+<p>最值得记住的是下面这张表：</p>
+<table>
+  <thead>
+      <tr>
+          <th>工作类型</th>
+          <th>推荐流程</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>极小修改，设计已经明确</td>
+          <td>One-shot</td>
+      </tr>
+      <tr>
+          <td>局部功能、明确的实现目标</td>
+          <td><code>/implement</code></td>
+      </tr>
+      <tr>
+          <td>一个具体行为，需要测试驱动</td>
+          <td><code>/tdd</code></td>
+      </tr>
+      <tr>
+          <td>设计尚不明确</td>
+          <td><code>/grill-with-docs</code></td>
+      </tr>
+      <tr>
+          <td>工作量大，跨多个开发会话</td>
+          <td>Grilling → Spec → Tickets → Implement</td>
+      </tr>
+      <tr>
+          <td>根因未知的复杂 Bug</td>
+          <td><code>/diagnosing-bugs</code></td>
+      </tr>
+  </tbody>
+</table>
+
+      </div>
+
+
+      <footer>
+        
+
+
+        <div id="disqus_thread"></div>
+<script>
+  window.disqus_config = function () {
+    
+    
+    
+    };
+    (function() {
+        if (["localhost", "127.0.0.1"].indexOf(window.location.hostname) != -1) {
+            document.getElementById('disqus_thread').innerHTML = 'Disqus comments not available by default when the website is previewed locally.';
+            return;
+        }
+        var d = document, s = d.createElement('script'); s.async = true;
+        s.src = '//' + "yourdiscussshortname" + '.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+    
+    document.addEventListener('themeChanged', function (e) { 
+        if (document.readyState == 'complete') {
+          DISQUS.reset({ reload: true, config: disqus_config });
+        }
+    });
+</script>
+        
+        
+        
+        
+        
+        
+      </footer>
+    </article>
+
+    
+  </section>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+      2019 -
+    
+    2026
+     Konlil 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.js"></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>
