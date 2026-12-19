@@ -49,17 +49,23 @@ jobs:
       - name: Install Node.js dependencies
         run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
       - name: Build with Hugo
+        id: hugo
         env:
           HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
           HUGO_ENVIRONMENT: production
         run: |
+          # Use a fresh directory so checked-in local previews cannot be published.
+          output_dir="$(mktemp -d "$RUNNER_TEMP/hugo-pages.XXXXXX")"
           hugo \
             --minify \
+            --destination "$output_dir" \
             --baseURL "${{ steps.pages.outputs.base_url }}/"
+          test -s "$output_dir/index.html"
+          printf 'path=%s\n' "$output_dir" >> "$GITHUB_OUTPUT"
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./public
+          path: ${{ steps.hugo.outputs.path }}
 
   # Deployment job
   deploy:
